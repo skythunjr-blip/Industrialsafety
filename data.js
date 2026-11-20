@@ -11,7 +11,7 @@ const SAFETY_DATA = {
     totalFolders: 888,
     // 외부 클라우드 배포용 보안 PIN (기본값: 1234, 필요 시 자유롭게 변경 가능)
     securityPin: "1234",
-    lastSynced: "2026-11-09 13:50",
+    lastSynced: "2026-11-20 17:58",
   },
 
   // 0. 클라우드 24시간 모드용 최신 서류 동기화 스냅샷
