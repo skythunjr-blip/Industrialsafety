@@ -5,27 +5,27 @@
 const SAFETY_DATA = {
   meta: {
     systemName: "3사 통합 산업안전보건 관제 시스템",
-    baseDate: "2026-11-02",
+    baseDate: "2026-12-04",
     corporations: ["케이프라이드", "보담", "케이펙"],
-    totalFiles: 4095,
-    totalFolders: 888,
+    totalFiles: 8426,
+    totalFolders: 1827,
     // 외부 클라우드 배포용 보안 PIN (기본값: 1234, 필요 시 자유롭게 변경 가능)
     securityPin: "1234",
-    lastSynced: "2026-11-20 17:58",
+    lastSynced: "2026-12-04 18:02",
   },
 
   // 0. 클라우드 24시간 모드용 최신 서류 동기화 스냅샷
   cloudRecentFiles: [
-    { name: "F-I011-01(Rev.04) 인증계획 확인서_(주)보담_2026 복사본.pdf", folder: "2차 사후심사 관련", date: "2026-11-09 08:59", size: "117.9 KB", ext: ".pdf" },
-    { name: "F-I011-01(Rev.04) 인증계획 확인서_주식회사 케이프라이드_2026 복사본.pdf", folder: "2차 사후심사 관련", date: "2026-11-09 08:59", size: "118.2 KB", ext: ".pdf" },
-    { name: "심사보고서-백두대간영농조합법인.pdf", folder: "백두대간", date: "2026-11-05 16:08", size: "551.6 KB", ext: ".pdf" },
-    { name: "심사보고서-보담.pdf", folder: "보담", date: "2026-11-05 16:08", size: "549.3 KB", ext: ".pdf" },
-    { name: "심사보고서-케이프라이드.pdf", folder: "케이프라이드", date: "2026-11-05 16:08", size: "527.4 KB", ext: ".pdf" },
-    { name: "F-I011-01(Rev.04) 인증계획 확인서_주식회사 케이프라이드.pdf", folder: "케이프라이드", date: "2026-11-05 16:07", size: "118.5 KB", ext: ".pdf" },
-    { name: "ISO45001재인증-케이프라이드.pdf", folder: "케이프라이드", date: "2026-11-05 16:07", size: "206.2 KB", ext: ".pdf" },
-    { name: "F-P018-01(Rev.02) 심사 만족도 설문서_2025_주식회사 케이프라이드.hwp", folder: "케이프라이드", date: "2026-11-05 16:07", size: "91.5 KB", ext: ".hwp" },
-    { name: "F-I011-01(Rev.04) 인증계획 확인서_백두대간영농조합법인.pdf", folder: "백두대간", date: "2026-11-05 16:07", size: "117.1 KB", ext: ".pdf" },
-    { name: "ISO45001재인증-백두대간.pdf", folder: "백두대간", date: "2026-11-05 16:07", size: "206.0 KB", ext: ".pdf" }
+    { name: "보담 위험성 평가표 -2026.06.xlsx", folder: "보담 안전점검", date: "2026-11-26 09:55", size: "956.1 KB", ext: ".xlsx" },
+    { name: "보담 위험성 평가표 -2026.10.xlsx", folder: "보담 안전점검", date: "2026-11-26 09:49", size: "998.8 KB", ext: ".xlsx" },
+    { name: "보담 위험성 평가표 -2026.08.xlsx", folder: "보담 안전점검", date: "2026-11-26 09:49", size: "904.1 KB", ext: ".xlsx" },
+    { name: "보담 위험성 평가표 -2026.02.xlsx", folder: "보담 안전점검", date: "2026-11-26 09:49", size: "1020.1 KB", ext: ".xlsx" },
+    { name: "보담-사원연명부-2026.numbers", folder: "급여대장", date: "2026-11-26 09:47", size: "2.2 MB", ext: ".numbers" },
+    { name: "급여대장_보담_2606_하주연.numbers", folder: "급여대장", date: "2026-11-26 09:26", size: "880.3 KB", ext: ".numbers" },
+    { name: "급여대장-보담-2608-하주연.numbers", folder: "급여대장", date: "2026-11-26 09:26", size: "922.2 KB", ext: ".numbers" },
+    { name: "급여대장-보담-2602-이선우.numbers", folder: "급여대장", date: "2026-11-26 09:26", size: "812.4 KB", ext: ".numbers" },
+    { name: "급여대장-보담-2610-하주연.numbers", folder: "급여대장", date: "2026-11-26 09:26", size: "991.8 KB", ext: ".numbers" },
+    { name: "지게차_작업계획서_중량물취급_원주공장-2026.docx", folder: "지게차안전점검표", date: "2026-11-25 10:10", size: "973.3 KB", ext: ".docx" }
   ],
 
   // 1. 긴급 D-Day 및 알림 항목
@@ -45,7 +45,7 @@ const SAFETY_DATA = {
       level: "warning",
       title: "차기 작업환경측정 예정일",
       corp: "케이프라이드",
-      dday: "2026.12.18",
+      dday: "2026.12.18 (D-14)",
       desc: "2026년 상반기 패티가공실 최고 89.8 dB(A) 측정 결과에 따라 반기 측정 기준으로 관리. 건강한일터환경보건컨설팅과 차기 측정 일정 확인 요망.",
       actionText: "측정현황 보기",
       actionCategory: "health",
@@ -63,10 +63,10 @@ const SAFETY_DATA = {
     {
       id: "alt-4",
       level: "info",
-      title: "월간 AED(자동심장충격기) 11월 정기점검",
+      title: "월간 AED(자동심장충격기) 12월 정기점검",
       corp: "케이프라이드 본사",
-      dday: "매월 초 (11.01~11.04)",
-      desc: "본사 비치 자동심장충격기 배터리/패드 작동점검 후 스캔본 점검표 폴더 편철. (관리자: 김희영 10.22 수료 완료)",
+      dday: "매월 초 (12.01-12.04)",
+      desc: "본사 비치 자동심장충격기 배터리/패드 작동점검 후 스캔본 점검표 폴더 편철. (10월분까지 편철, 11-12월분 보완 필요)",
       actionText: "점검표 등록",
       actionCategory: "aed",
     },
@@ -120,7 +120,7 @@ const SAFETY_DATA = {
       safetyManagerDetail: "안전보건관리책임자: 이승수 대표 직접 선임 / 2026.10.15 책임자 보수교육(6시간) 이수 완료",
       location: "강원도 원주시 저금어지길 456, 2층 (가현동, 강원LPC)",
       industry: "도소매·음식·가공업 (농축산물 도소매 및 1차 육가공)",
-      workers: "약 110명",
+      workers: "108명 (10월 급여대장 실명 기준, 연명부 등재 92명)",
       accidentRate2025: "0.45% (동종평균 0.40% 대비 +0.05%p)",
       accidentHistory: [
         { year: "2022~2024년 (3년 평균)", rate: "0.82%", benchmark: "0.65%", status: "동종 평균 상회" },
@@ -135,7 +135,7 @@ const SAFETY_DATA = {
       isoDetails: "인증기관: (주)한국기업인증원 / 관리번호: kociO-2d45213 / 2차 사후심사: 2026.10.26~10.27 (1.5 MD, 1,980,000원)",
       keyHazards: ["원육 해체 및 칼 절단 베임", "비상대피로 파레트 적치 위험", "지게차 상하차"],
       keyEquipment: "가공 육절기, 작업대, 냉장창고 이송 설비",
-      statusSummary: "보건관리전문기관 월별 상태보고서(1~10월) 완벽 보관, ISO 45001 인증 유지",
+      statusSummary: "보건관리 상태보고서(1-10월) 및 2026 위험성평가(02·06·08·10월) 편철, ISO 45001 인증 유지",
       folderPath: "안전보건관리체계 (보담)/ (142개 파일), 보건관리상태보고서/2026/보담/"
     },
     "케이펙": {
@@ -393,16 +393,16 @@ const SAFETY_DATA = {
       category: "위험성평가",
       title: "2026년 정기 위험성평가 결과표 및 라인별 감소대책서",
       corp: "3사 공통",
-      currentStatus: "2025년본만 보관됨 (2026년 공백)",
+      currentStatus: "보담 2026.02·06·08·10월본 편철 완료 (케이프라이드 2026년 미편철)",
       urgency: "urgent",
-      urgencyBadge: "🚨 즉시작성 필요",
-      whyMissing: "2025년 정기 위험성평가표는 구비되어 있으나, 2026년도 정기 위험성평가 실시 결과표와 감소대책 이행계획서 파일이 업로드되지 않은 상태입니다.",
-      actionToTake: "관리감독자 및 현장 작업자 참여하에 2026년 정기평가표를 작성하고, 근로자 서명 날인 후 스캔본을 폴더에 편철하세요.",
+      urgencyBadge: "🚨 케이프라이드 보완필요",
+      whyMissing: "보담은 2026년 2·6·8·10월 위험성평가표가 편철되었으나(정리본 상·하반기 파일은 구형본 교체 필요), 케이프라이드 2026년 정기 위험성평가 결과표 파일이 아직 업로드되지 않았습니다.",
+      actionToTake: "케이프라이드 관리감독자 및 현장 작업자 참여하에 2026년 정기평가표를 작성·편철하고, 정리본 보담 26년 폴더의 구형본을 최신본(2026.06/10)으로 교체하세요.",
       legalClause: "산안법 제36조 (미실시 시 500만원 과태료)",
       targetFolder: "위험성평가/케이프라이드/26년/",
       autoDetected: true,
-      foundFile: "케이. 위험성평가표-2025.xlsx",
-      detectedDate: "2026-11-05 16:07"
+      foundFile: "보담 위험성 평가표 -2026.10.xlsx",
+      detectedDate: "2026-11-26 09:49"
     },
     {
       id: "req-2",

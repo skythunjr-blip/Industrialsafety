@@ -358,24 +358,24 @@ const CORP_STATS_BY_YEAR = {
       regular_workers: 133,
       contract_workers: 91,
       risk_assessment_rate: 94,
-      risk_assessment_status: "편철 준비 중 (11.20 마감)",
+      risk_assessment_status: "2025년본 보관 중 (2026년 정기평가표 편철 확인 필요)",
       health_check_rate: 98,
       health_check_status: "가을 출장검진 완료 / 2차 정밀검진 추적 관리 중",
-      status_summary: "2026년 10월 최신 사원연명부 기준: 225명 (정규직 133 / 계약직 91)"
+      status_summary: "2026년 최신 사원연명부(2609 시트) 기준: 225명 (실명 재직 223명: 정규 132 / 계약 90 / CEO 1)"
     },
     {
       corp_name: "보담",
       year: "2026",
-      worker_count: 99,
+      worker_count: 108,
       gender_male: 34,
-      gender_female: 65,
-      regular_workers: 62,
-      contract_workers: 37,
-      risk_assessment_rate: 91,
-      risk_assessment_status: "정기 이행 중 (도급 합동점검 완비)",
+      gender_female: 58,
+      regular_workers: 50,
+      contract_workers: 29,
+      risk_assessment_rate: 94,
+      risk_assessment_status: "2026.02·06·08·10월 평가표 편철 완료 (정리본 상·하반기 구형본 교체 필요)",
       health_check_rate: 100,
-      health_check_status: "가을 출장검진 완료 / 11월 수검 독려 진행 중",
-      status_summary: "2026년 10월 최신 사원연명부 기준: 99명 (정규직 62 / 계약직 37)"
+      health_check_status: "가을 출장검진 완료 / 연말 미수검자 최종 점검",
+      status_summary: "2026년 10월 급여대장 기준: 108명 (본사·지원 22 / 직영·매장 86 · 연명부 등재 92명)"
     },
     {
       corp_name: "케이펙",
@@ -443,8 +443,8 @@ const CORP_STATS_BY_YEAR = {
 const ROSTER_STATS = {
   byYear: {
     '2026': {
-      baseDate: "2026-10 최신본",
-      totalWorkers: 324,
+      baseDate: "2026-10 급여대장·연명부 최신본 (11/26 동기화)",
+      totalWorkers: 333,
       kpride: {
         corpName: "(주)케이프라이드",
         total: 225,
@@ -465,15 +465,16 @@ const ROSTER_STATS = {
       },
       bodam: {
         corpName: "(주)보담",
-        total: 99,
-        gender: { male: 34, female: 65 },
-        employment: { regular: 62, contract: 37 },
+        total: 108,
+        gender: { male: 34, female: 58 },
+        employment: { regular: 50, contract: 29 },
         departments: [
-          { dept: "생산부 (신선생산/가공)", count: 58, riskLevel: "주의 (기계설비)" },
-          { dept: "식육사업본부", count: 18, riskLevel: "주의 (식육가공)" },
-          { dept: "SCM/물류팀", count: 12, riskLevel: "주의 (지게차 운행)" },
-          { dept: "관리/회계/계열화", count: 10, riskLevel: "일반" },
-          { dept: "대표이사(CEO)", count: 1, riskLevel: "총괄" }
+          { dept: "식육사업본부 (EH팀/직영·매장)", count: 99, riskLevel: "주의 (칼 절단/베임)" },
+          { dept: "계열화사업 (상품팀)", count: 4, riskLevel: "일반" },
+          { dept: "식육사업본부 (임원/도소매)", count: 2, riskLevel: "총괄/일반" },
+          { dept: "신선생산부 (신선생산과)", count: 1, riskLevel: "주의 (기계설비)" },
+          { dept: "SCM팀 (물류/지게차)", count: 1, riskLevel: "주의 (지게차 운행)" },
+          { dept: "자금회계팀", count: 1, riskLevel: "일반" }
         ]
       },
       kpec: {
@@ -733,7 +734,7 @@ const SAFETY_CALENDAR_EVENTS = [
     category: "작업환경측정",
     desc: "상반기(06.18) 패티가공실 소음 89.8 dB(A) 측정 결과에 따라 반기 측정 기준으로 관리하는 차기 측정 예정일. 건강한일터와 일정 확인 요망.",
     tip: "💡 작업환경측정은 시행규칙 제190조에 따라 실시합니다. 측정 당일에는 통상적인 작업조건과 유해인자 노출 상태가 대표성 있게 반영되도록 측정기관과 사전 조율하세요.",
-    ddayText: "D-42"
+    ddayText: "D-14"
   }
 ];
 
@@ -1597,20 +1598,21 @@ const STATUTORY_EVIDENCE_DATA = [
   {
     id: "ev-01",
     code: "EVD-RISK-2025-26",
-    title: "2025년 정기 위험성평가표 & 2026년 수시 위험성평가표",
+    title: "2025년 정기 위험성평가표 & 2026년 보담·수시 위험성평가표",
     category: "위험성평가",
     lawRef: "산업안전보건법 제36조",
     retention: "3년 보존 (산안법 제164조)",
     retentionBadge: "3년 보존",
     badgeColor: "amber",
     corps: ["케이프라이드", "보담"],
-    status: "완료 (현장 유효 보관)",
-    targetYear: "2025 ~ 2026",
-    filePath: "02_위험성평가·순회점검(정기·수시·순회일지)/위험성평가/",
+    status: "보담 2026.02-10 편철 / 케이프라이드 2026년 확인필요",
+    targetYear: "2025 - 2026",
+    filePath: "보담 안전점검/ · 02_위험성평가·순회점검(정기·수시·순회일지)/위험성평가/",
     sampleFiles: [
-      "보담/25년/보담 위험성 평가표 -2025.pdf",
-      "케이프라이드/25년/케이프라이드 정기 위험성평가표.xlsx",
-      "2026년_산재 6건 재발방지 수시위험성평가표.xlsx"
+      "보담 안전점검/보담 위험성 평가표 -2026.10.xlsx",
+      "보담 안전점검/보담 위험성 평가표 -2026.06.xlsx",
+      "케이프라이드/25년/0-1 케이프라이드 , 위험성평가.xlsx",
+      "수시위험성평가/2026/산재/2026년 산재 수시위험성평가"
     ],
     summary: "공정별 유해·위험요인 파악, 빈도·강도 3단계 추정, 위험성 감소대책 수립 및 실행 확인서.",
     auditCheckpoints: [

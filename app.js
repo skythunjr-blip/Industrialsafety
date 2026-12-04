@@ -1103,7 +1103,7 @@ function renderRosterModalContent(year) {
           </span>
           <h4 class="font-bold text-sm text-slate-900 mt-1">2사 관리 총원: <span class="text-indigo-700 font-mono text-base font-extrabold">${data.totalWorkers}명</span></h4>
           <p class="text-[11px] text-slate-600 mt-0.5">
-            ${is2025 ? '케이프라이드(324명) + 보담·백두대간 합산(280명)' : '케이프라이드(225명) + 보담(99명)'}
+            ${is2025 ? '케이프라이드(324명) + 보담·백두대간 합산(280명)' : `케이프라이드(${data.kpride.total}명) + 보담(${data.bodam.total}명 · 연명부 등재 92명)`}
           </p>
         </div>
         <div class="text-[10px] text-slate-500 sm:text-right">
@@ -1503,8 +1503,8 @@ function toggleMobileSidebar() {
 // ==========================================
 // 9. 월간 법정 안전 캘린더 렌더링 (Option 3)
 // ==========================================
-let currentCalMonth = '2026-11';
-let selectedCalDate = '2026-11-06';
+let currentCalMonth = '2026-12';
+let selectedCalDate = '2026-12-18';
 
 function switchCalendarMonth(monthStr) {
   currentCalMonth = monthStr;
@@ -1559,7 +1559,7 @@ function renderCalendar() {
   for (let d = 1; d <= totalDays; d++) {
     const dStr = String(d).padStart(2, "0");
     const fullDateStr = `${yearStr}-${monthStr}-${dStr}`;
-    const isToday = (fullDateStr === "2026-11-06");
+    const isToday = (fullDateStr === "2026-12-04");
     const isSelected = (fullDateStr === selectedCalDate);
 
     const dayOfWeek = new Date(year, month - 1, d).getDay();
