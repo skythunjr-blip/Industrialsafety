@@ -1504,7 +1504,7 @@ function toggleMobileSidebar() {
 // 9. 월간 법정 안전 캘린더 렌더링 (Option 3)
 // ==========================================
 let currentCalMonth = '2026-12';
-let selectedCalDate = '2026-12-18';
+let selectedCalDate = '2026-12-31';
 
 function switchCalendarMonth(monthStr) {
   currentCalMonth = monthStr;
@@ -1518,7 +1518,7 @@ function switchCalendarMonth(monthStr) {
   } else {
     if (btn11) btn11.className = "cal-month-btn px-4 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition font-bold";
     if (btn12) btn12.className = "cal-month-btn px-4 py-1.5 rounded-lg bg-white text-emerald-700 shadow-xs transition font-bold";
-    selectedCalDate = "2026-12-18";
+    selectedCalDate = "2026-12-31";
   }
 
   renderCalendar();
@@ -1559,7 +1559,7 @@ function renderCalendar() {
   for (let d = 1; d <= totalDays; d++) {
     const dStr = String(d).padStart(2, "0");
     const fullDateStr = `${yearStr}-${monthStr}-${dStr}`;
-    const isToday = (fullDateStr === "2026-12-04");
+    const isToday = (fullDateStr === "2026-12-25");
     const isSelected = (fullDateStr === selectedCalDate);
 
     const dayOfWeek = new Date(year, month - 1, d).getDay();
